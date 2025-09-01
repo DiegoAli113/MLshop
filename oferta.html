@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestro Productos</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/oferta.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <img src="../assets/images/logoM.jpg" alt="Logo de Marca">
+                <h1>Nuestro Productos</h1>
+            </div>
+            
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="Producto.html">Productos</a></li>
+                    <li><a href="oferta.html">Ofertas</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li>
+                        <a href="#" class="cart-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count">3</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <ul class="breadcrumb-container">
+                <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+                <li class="breadcrumb-item"><a href="Producto.html">Productos</a></li>
+                <li class="breadcrumb-item"><a href="#">Medias</a></li>
+                <li class="breadcrumb-item">Medias de Algodón Premium</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Product Section -->
+    <div class="container">
+        <div class="product">
+            <div class="product-gallery">
+                <div class="main-image">
+                    <img src="../assets/images/mediaTr.jpg" alt="Medias de algodón premium" id="main-image">
+                </div>
+                <div class="thumbnail-container">
+                    <div class="thumbnail active" data-image="../assets/images/mediaTr.jpg">
+                        <img src="../assets/images/mediaTr.jpg" alt="Miniatura 1">
+                    </div>
+                    <div class="thumbnail" data-image="assets/images/mediaO.jpg">
+                        <img src="../assets/images/mediaO.jpg" alt="Miniatura 2">
+                    </div>
+                    <div class="thumbnail" data-image="assets/images/mediaT.jpg">
+                        <img src="../assets/images/mediaT.jpg" alt="Miniatura 3">
+                    </div>
+                    <div class="thumbnail" data-image="assets/images/mediaTr.jpg">
+                        <img src="../assets/images/mediaTr.jpg" alt="Miniatura 4">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-info">
+                <h1 class="product-title">Medias Premium</h1>
+                <div class="product-price">
+                    <span class="current-price">$1.000</span>
+                    <span class="original-price">$1.200</span>
+                    <span class="discount-badge">20% OFF</span>
+                </div>
+                
+                <p class="product-description">
+                    Nuestras medias premium están diseñadas para ofrecerte la máxima comodidad durante todo el día. Estas medias son suaves, transpirables y duraderas.
+                </p>
+                
+                <div class="product-features">
+                    <h3>Características:</h3>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Alta calidad</li>
+                        <li><i class="fas fa-check"></i> Suaves y transpirables</li>
+                        <li><i class="fas fa-check"></i> Elástico antideslizante en el tobillo</li>
+                        <li><i class="fas fa-check"></i> Diseño sin costuras para mayor comodidad</li>
+                        <li><i class="fas fa-check"></i> Disponible en múltiples colores</li>
+                    </ul>
+                </div>
+                
+                <div class="product-options">
+                    <div class="color-options">
+                        <div class="option-title">Color:</div>
+                        <div class="color-option active" style="background-color: #4a154b;" data-color="Burgundy"></div>
+                        <div class="color-option" style="background-color: #000;" data-color="Black"></div>
+                        <div class="color-option" style="background-color: #2b2b2b;" data-color="Charcoal"></div>
+                        <div class="color-option" style="background-color: #fff; border: 1px solid #eee;" data-color="White"></div>
+                    </div>
+                    
+                    <div class="size-options">
+                        <div class="option-title">Talla:</div>
+                        <div class="size-option active">S</div>
+                        <div class="size-option">M</div>
+                        <div class="size-option">L</div>
+                        <div class="size-option">XL</div>
+                    </div>
+                    
+                    <div class="quantity-selector">
+                        <div class="option-title">Cantidad:</div>
+                        <button class="quantity-btn" id="decrease">-</button>
+                        <input type="number" class="quantity-input" value="1" min="1" max="10">
+                        <button class="quantity-btn" id="increase">+</button>
+                    </div>
+                    
+                    <div class="action-buttons">
+                        <button class="btn btn-primary"><i class="fas fa-shopping-cart"></i> Añadir al Carrito</button>
+                        <button class="btn btn-secondary"><i class="fas fa-heart"></i> Guardar</button>
+                    </div>
+                </div>
+                
+                <div class="product-meta">
+                    <div class="meta-item">
+                        <i class="fas fa-truck"></i> 
+                    </div>
+                    <div class="meta-item">
+                        <i class="fas fa-undo"></i> 
+                    </div>
+                    <div class="meta-item">
+                        <i class="fas fa-shield-alt"></i> 
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Related Products -->
+        <div class="related-products">
+            <div class="section-title">
+                <h2>Productos Relacionados</h2>
+            </div>
+            
+            <div class="product-grid">
+                <!-- Producto 1 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="../assets/images/mediaTr.jpg" alt="Medias deportivas">
+                    </div>
+                    <div class="product-info-sm">
+                        <h3 class="product-title-sm">Medias</h3>
+                        <div class="product-price-sm">$1.000</div>
+                        <button class="add-to-cart-sm">Añadir al Carrito</button>
+                    </div>
+                </div>
+                
+                <!-- Producto 2 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="../assets/images/mediaO.jpg" alt="Medias compresivas">
+                    </div>
+                    <div class="product-info-sm">
+                        <h3 class="product-title-sm">Medias</h3>
+                        <div class="product-price-sm">$1.000</div>
+                        <button class="add-to-cart-sm">Añadir al Carrito</button>
+                    </div>
+                </div>
+                
+                <!-- Producto 3 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="../assets/images/mediaT.jpg" alt="Accesorio de moda">
+                    </div>
+                    <div class="product-info-sm">
+                        <h3 class="product-title-sm">Medias</h3>
+                        <div class="product-price-sm">$1.000</div>
+                        <button class="add-to-cart-sm">Añadir al Carrito</button>
+                    </div>
+                </div>
+                
+                <!-- Producto 4 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="../assets/images/mediaTr.jpg" alt="Medias divertidas">
+                    </div>
+                    <div class="product-info-sm">
+                        <h3 class="product-title-sm">Medias con Diseños Divertidos</h3>
+                        <div class="product-price-sm">$1.000</div>
+                        <button class="add-to-cart-sm">Añadir al Carrito</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-section">
+                <h3>Medias & Accesorios</h3>
+                <p>Tu tienda de confianza para medias y accesorios de la más alta calidad. Encuentra el estilo perfecto para cada ocasión.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/milagros.ali.106/about"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/milagrosali2?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Enlaces Rápidos</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="Producto.html">Productos</a></li>
+                    <li><a href="oferta.html">Ofertas Especiales</a></li>
+                    <!--<li><a href="#">Nuevas Colecciones</a></li>
+                    <li><a href="#">Política de Devoluciones</a></li>-->
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Ayuda</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Preguntas Frecuentes</a></li>
+                    <!--<li><a href="#">Envíos y Entregas</a></li>
+                    <li><a href="#">Devoluciones</a></li>
+                    <li><a href="#">Guía de Tallas</a></li>-->
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <ul class="footer-links">
+                    <li><i class="fas fa-map-marker-alt"></i>  25 de mayo 597 b - Parana (E.R)</li>
+                    <li><i class="fas fa-phone"></i> +54 9 3434570723</li>
+                    <li><i class="fas fa-envelope"></i> alimilagros058@gmail.com</li>
+                    <!--<li><i class="fas fa-clock"></i> Lun-Vie: 9:00 - 18:00</li>-->
+                </ul>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="../js/oferta.js"></script>
+
+</body>
+</html>
